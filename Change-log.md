@@ -1,0 +1,13 @@
+**timed-grid-list.fieldplugin.zip** version 1.6.7
+
+1. Replaced "Start" with play button.
+1. Replaced "Start button" color from green to blue.
+1. Replaced "Finish" with checkmark.
+1. Added "pause" symbol.
+1. Replaced "Back" and "Next" with icons.
+1. Fixed bug that would change metadata when the finish button is clicked on return to the field.
+1. Hide finish button when test is complete.
+***
+**timed-grid-list.fieldplugin.zip** version 1.5.1
+
+1. first release.
