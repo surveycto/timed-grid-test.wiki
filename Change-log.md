@@ -1,5 +1,5 @@
 **timed-grid-list.fieldplugin.zip** version 1.10.11
-`> `
+
 1. Added the option to automatically advance to the next field if the first 'x' items (value of `end-after`) are incorrect. See the improvements to the `strict` parameter for more details.
 1. Added a new `finish` parameter - This allows for greater control of what happens when the test ends early using the finish button.
  See the `finish` parameter for details.
