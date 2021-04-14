@@ -1,4 +1,4 @@
-**timed-grid-list.fieldplugin.zip version 1.10.29**
+**timed-grid-list.fieldplugin.zip** version 1.10.29
 
 1. Added text resizing - the labels for grid buttons will resize to fill the button to prevent overflow. This is useful for long words.
 1. Improved _Test complete_ button - the button now advances you to the next field when clicked.
