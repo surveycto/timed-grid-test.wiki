@@ -1,3 +1,10 @@
+**timed-grid-list.fieldplugin.zip version 1.10.29**
+
+1. Added text resizing - the labels for grid buttons will resize to fill the button to prevent overflow. This is useful for long words.
+1. Improved _Test complete_ button - the button now advances you to the next field when clicked.
+1. Improved positioning of modals ("pop-up messages") in screens with long labels or those using the plug-in in a field list. The modal is anchored relative to the grid rather than the full screen.
+1. Improved process flow when ending a test - when timer runs out, a pop up modal provides instructions on what to do next.
+
 **timed-grid-list.fieldplugin.zip** version 1.10.11
 
 1. Added the option to automatically advance to the next field if the first 'x' items (value of `end-after`) are incorrect. See the improvements to the `strict` parameter for more details.
