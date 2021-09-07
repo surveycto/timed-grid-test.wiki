@@ -1,9 +1,24 @@
+**timed-grid-list.fieldplugin.zip** version 2.0.0
+
+1. Added integer values for `type` - the `type` parameter can now take integer values to determine the number of columns that will be displayed on a screen.
+1. Added `page-rows` parameter -  this takes an integer which determines the number of rows to be displayed per page.
+1. Improved support for tests with long choice lists including better paging and support for unlimited number of choices.* 
+1. Improved support for pausing tests. Test stays paused when swiping to and from the screen.
+1. Removed the continuity functionality - you can now manage this using the `page-rows` parameter to manage the number of rows on this page. 
+1. Minor bug fixes.
+
+*Within [performance limits](https://docs.surveycto.com/02-designing-forms/05-performance-and-debugging/03.performance.html).
+
+***
+
 **timed-grid-list.fieldplugin.zip** version 1.10.29
 
 1. Added text resizing - the labels for grid buttons will resize to fill the button to prevent overflow. This is useful for long words.
 1. Improved _Test complete_ button - the button now advances you to the next field when clicked.
 1. Improved positioning of modals ("pop-up messages") in screens with long labels or those using the plug-in in a field list. The modal is anchored relative to the grid rather than the full screen.
 1. Improved process flow when ending a test - when timer runs out, a pop up modal provides instructions on what to do next.
+
+***
 
 **timed-grid-list.fieldplugin.zip** version 1.10.11
 
