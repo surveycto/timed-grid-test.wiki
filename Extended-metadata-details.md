@@ -5,3 +5,4 @@ The metadata field includes some extra fields that can be useful for those looki
     * Which items have been selected (so we can mark them as selected when we return to the field)
     * What is the position of the last selected item - so we look at its position in the grid rather than the value.
 * 2 - Boolean value marking whether the test has been completed or not. `true` means the test is complete. `false` means the test is not complete and on returning to the field, the test will revert to the state it was in before the user left the field.
+* 3 - Value of `pause` used to keep track of whether the test was paused when swiping forward and backwards.
